@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#102019" />
+  <title>FUASK CONNECT — Your campus, connected</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-page="home" aria-label="FUASK Connect home">
+        <span class="brand-mark">F<span>+</span></span>
+        <span class="brand-copy"><strong>FUASK</strong><small>CONNECT</small></span>
+      </a>
+      <div class="campus-label">YOUR CAMPUS SPACE</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-link active" data-page="home"><span class="nav-icon">⌂</span> Overview</button>
+        <button class="nav-link" data-page="community"><span class="nav-icon">◉</span> Community <span class="nav-pill">Live</span></button>
+        <button class="nav-link" data-page="marketplace"><span class="nav-icon">▦</span> Marketplace</button>
+        <button class="nav-link" data-page="transport"><span class="nav-icon">↗</span> Transport</button>
+        <button class="nav-link" data-page="news"><span class="nav-icon">▤</span> Campus news</button>
+        <button class="nav-link" data-page="library"><span class="nav-icon">▣</span> Digital library</button>
+        <button class="nav-link" data-page="assistant"><span class="nav-icon">✳</span> AI assistant <span class="new-pill">NEW</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card"><span class="help-spark">✦</span><strong>Make campus life easier.</strong><p>Connect with people, discover services and stay in the loop.</p></div>
+        <button class="nav-link" data-page="account"><span class="nav-icon">⚙</span> My account</button>
+        <div class="profile-mini"><div class="avatar">ST</div><div><strong>Student account</strong><small>Preview mode</small></div><span class="online-dot"></span></div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button>
+        <div class="breadcrumb"><span>FUASK CONNECT</span><b>/</b><strong id="crumb">Overview</strong></div>
+        <div class="top-actions">
+          <label class="search-box"><span>⌕</span><input id="globalSearch" type="search" placeholder="Search campus..." aria-label="Search campus"></label>
+          <button class="icon-button" id="themeToggle" title="Toggle theme" aria-label="Toggle theme">☼</button>
+          <button class="icon-button notification-button" title="Notifications" aria-label="Notifications">♧<i></i></button>
+          <button class="top-avatar" data-page="account" title="My account">ST</button>
+        </div>
+      </header>
+
+      <div class="content-wrap">
+        <section class="page active-page" id="page-home">
+          <div class="welcome-row">
+            <div><div class="eyebrow"><span class="live-dot"></span> THE CAMPUS, IN ONE PLACE</div><h1>Your campus.<br><em>Your community.</em></h1><p class="intro">Good day! Discover what's happening around FUASK, connect with students and find what you need.</p></div>
+            <div class="welcome-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="art-core">F<span>+</span></div><span class="float-chip chip-chat">◉ &nbsp; Connect</span><span class="float-chip chip-shop">▦ &nbsp; Discover</span><span class="float-chip chip-learn">✳ &nbsp; Learn</span></div>
+          </div>
+
+          <div class="quick-grid">
+            <button class="quick-card" data-page="community"><span class="quick-icon green">◉</span><span><strong>Campus community</strong><small>Chat and connect</small></span><b>↗</b></button>
+            <button class="quick-card" data-page="marketplace"><span class="quick-icon orange">▦</span><span><strong>Marketplace</strong><small>Shop from campus sellers</small></span><b>↗</b></button>
+            <button class="quick-card" data-page="transport"><span class="quick-icon blue">↗</span><span><strong>Get a ride</strong><small>Find campus transport</small></span><b>↗</b></button>
+            <button class="quick-card" data-page="library"><span class="quick-icon purple">▣</span><span><strong>Study resources</strong><small>Books and course materials</small></span><b>↗</b></button>
+          </div>
+
+          <div class="section-heading"><div><div class="eyebrow">CAMPUS PULSE</div><h2>What's happening</h2></div><button class="text-link" data-page="news">View all updates <span>↗</span></button></div>
+          <div class="dashboard-grid">
+            <article class="feature-news">
+              <div class="feature-image"><span class="image-tag">CAMPUS UPDATE</span><div class="feature-symbol">FU<span>+</span></div></div>
+              <div class="feature-body"><div class="meta">WELCOME TO YOUR CAMPUS SPACE <span>•</span> ANNOUNCEMENT</div><h3>Everything happening around FUASK, all in one place.</h3><p>Campus news, student activities and important updates will appear here as they are published by approved contributors.</p><button class="text-link" data-page="news">Explore campus news ↗</button></div>
+            </article>
+            <div class="side-stack">
+              <article class="mini-panel"><div class="panel-heading"><h3>Community activity</h3><span class="status-tag">COMING ALIVE</span></div><div class="empty-state"><div class="empty-icon">◉</div><strong>Your campus conversations start here.</strong><p>Join the community to meet students and follow discussions.</p><button class="small-primary" data-page="community">Explore community</button></div></article>
+              <article class="mini-panel assistant-promo"><div class="assistant-orb">✳</div><div><div class="meta">YOUR CAMPUS AI</div><h3>Meet your study companion.</h3><p>Get help understanding topics and finding resources.</p><button class="text-link" data-page="assistant">Open AI assistant ↗</button></div></article>
+            </div>
+          </div>
+          <div class="section-heading lower-heading"><div><div class="eyebrow">DISCOVER</div><h2>Made for campus life</h2></div></div>
+          <div class="discover-grid">
+            <button class="discover-card" data-page="marketplace"><span class="discover-emoji">🛍️</span><strong>Shop campus finds</strong><small>Fashion, books, snacks and more</small></button>
+            <button class="discover-card" data-page="transport"><span class="discover-emoji">🛵</span><strong>Move around</strong><small>Connect with available drivers</small></button>
+            <button class="discover-card" data-page="library"><span class="discover-emoji">📚</span><strong>Read and grow</strong><small>Find learning materials</small></button>
+            <button class="discover-card" data-page="news"><span class="discover-emoji">📣</span><strong>Stay informed</strong><small>Follow campus updates</small></button>
+          </div>
+          <footer>FUASK CONNECT <span>•</span> Built for a more connected campus.</footer>
+        </section>
+
+        <section class="page" id="page-community">
+          <div class="page-title"><div class="eyebrow">MEET. CHAT. BELONG.</div><h1>Campus community</h1><p>Find your people, join conversations and stay connected.</p></div>
+          <div class="placeholder-layout"><div class="placeholder-main"><div class="placeholder-icon">◉</div><h2>Your campus conversations live here.</h2><p>Private messages, department groups, level groups and student discussions will be available in this space.</p><div class="feature-list"><span>✓ Student-to-student messaging</span><span>✓ Department and level groups</span><span>✓ Report and block controls</span></div><button class="primary-button" data-notice="Community chat will be connected after student verification and database setup.">Set up community chat</button></div><aside class="placeholder-side"><strong>Community guidelines</strong><p>Be respectful. Protect personal information. No harassment, scams or spam. Report suspicious activity.</p></aside></div>
+        </section>
+
+        <section class="page" id="page-marketplace">
+          <div class="page-title"><div class="eyebrow">BUY LOCAL. SELL SMART.</div><h1>Campus marketplace</h1><p>Discover products and services offered by approved campus vendors.</p></div>
+          <div class="category-grid"><div>👕<strong>Clothing</strong></div><div>👟<strong>Shoes</strong></div><div>💍<strong>Jewellery</strong></div><div>📚<strong>Books</strong></div><div>🍪<strong>Snacks</strong></div><div>🎓<strong>Departmental wear</strong></div></div>
+          <div class="notice-panel"><div class="notice-icon">▦</div><div><h2>The campus marketplace is being prepared.</h2><p>Approved sellers will be able to list products, receive orders and chat with buyers. Students will be able to browse and contact sellers.</p><button class="primary-button" data-notice="Seller onboarding will open when marketplace accounts are connected.">Become a seller</button></div></div>
+        </section>
+
+        <section class="page" id="page-transport">
+          <div class="page-title"><div class="eyebrow">GET THERE EASIER</div><h1>Campus transport</h1><p>Find available campus drivers and request a ride.</p></div>
+          <div class="transport-options"><div class="transport-card"><span>🚗</span><h2>Car ride</h2><p>Connect with an available approved car driver.</p><button class="primary-button" data-notice="Ride booking will be activated after driver verification and dispatch setup.">Request a car</button></div><div class="transport-card"><span>🛵</span><h2>Bike ride</h2><p>Find a bike rider for a quick campus trip.</p><button class="primary-button" data-notice="Bike booking will be activated after driver verification and dispatch setup.">Request a bike</button></div></div>
+          <p class="safety-note">Safety first: driver identity, vehicle details, ride status and emergency/reporting processes must be verified before live bookings launch.</p>
+        </section>
+
+        <section class="page" id="page-news">
+          <div class="page-title"><div class="eyebrow">THE LATEST AROUND YOU</div><h1>Campus news</h1><p>Weekly reports, student activities and important announcements.</p></div>
+          <div class="notice-panel"><div class="notice-icon">▤</div><div><h2>Your campus bulletin starts here.</h2><p>Approved editors and administrators will publish verified updates. Students can react, comment and discuss each story.</p><button class="primary-button" data-notice="News publishing will be available to approved editors and administrators.">How publishing works</button></div></div>
+        </section>
+
+        <section class="page" id="page-library">
+          <div class="page-title"><div class="eyebrow">LEARN ANYWHERE</div><h1>Digital library</h1><p>Find course materials, books and useful learning resources.</p></div>
+          <div class="library-search"><span>⌕</span><input id="librarySearch" placeholder="Search books, courses or topics..."><button class="primary-button" data-notice="Library search will work when approved resources are added.">Search library</button></div>
+          <div class="notice-panel"><div class="notice-icon">▣</div><div><h2>A library built around your studies.</h2><p>Resources can be organised by department, course code, level and semester. Only materials we have permission to share will be uploaded.</p><button class="primary-button" data-notice="The library upload and download system will be added in a later stage.">Explore resources</button></div></div>
+        </section>
+
+        <section class="page" id="page-assistant">
+          <div class="page-title"><div class="eyebrow">YOUR CAMPUS STUDY COMPANION</div><h1>FUASK AI assistant</h1><p>Ask questions, understand difficult topics and get help finding resources.</p></div>
+          <div class="ai-shell"><div class="ai-head"><div class="assistant-orb">✳</div><div><strong>FUASK Assistant</strong><small><span class="live-dot"></span> Ready for a conversation preview</small></div></div><div class="ai-messages" id="aiMessages"><div class="bot-message">Hello! I'm your FUASK study companion. In the full version, I’ll help explain course topics, guide you to learning materials and answer campus-related questions. What would you like help with?</div></div><form class="ai-input" id="aiForm"><input id="aiPrompt" placeholder="Ask a question..." autocomplete="off"><button aria-label="Send message">➤</button></form><small class="disclaimer">Preview interface — AI responses will be connected to a secure AI service in a later stage.</small></div>
+        </section>
+
+        <section class="page" id="page-account">
+          <div class="page-title"><div class="eyebrow">YOUR SPACE</div><h1>Account and access</h1><p>FUASK CONNECT is designed for students, staff and approved vendors.</p></div>
+          <div class="account-grid"><div class="account-card"><span>🎓</span><h2>Student access</h2><p>Register with your university registration number and complete the required identity verification.</p><button class="primary-button" data-notice="Student registration will be enabled after secure authentication is connected.">Student registration</button></div><div class="account-card"><span>🏫</span><h2>Staff access</h2><p>University staff can join through an approved staff verification process.</p><button class="secondary-button" data-notice="Staff access will be enabled after the university verification process is agreed.">Staff sign in</button></div><div class="account-card"><span>🛍️</span><h2>Vendor access</h2><p>Approved sellers and service providers can manage listings and customer requests.</p><button class="secondary-button" data-notice="Vendor applications will be reviewed by platform administrators.">Vendor application</button></div></div>
+        </section>
+      </div>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>FUASK CONNECT — Account access</title>
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+  <main class="auth-wrap">
+    <a class="brand" href="index.html"><span class="mark">F<span>+</span></span><span><b>FUASK</b><small>CONNECT</small></span></a>
+    <section class="auth-card">
+      <div class="eyebrow">YOUR CAMPUS. YOUR COMMUNITY.</div>
+      <h1>Welcome to <em>FUASK CONNECT.</em></h1>
+      <p class="sub">Sign in or create an account to join the campus community.</p>
+      <div class="tabs"><button class="tab active" data-tab="login">Sign in</button><button class="tab" data-tab="register">Create account</button></div>
+      <form id="loginForm" class="auth-form">
+        <label>Email address<input type="email" id="loginEmail" placeholder="you@example.com" autocomplete="email" required></label>
+        <label>Password<input type="password" id="loginPassword" placeholder="Enter your password" autocomplete="current-password" minlength="8" required></label>
+        <button class="submit" type="submit">Sign in <span>→</span></button>
+        <button class="quiet" type="button" id="resetPassword">Forgot password?</button>
+      </form>
+      <form id="registerForm" class="auth-form hidden">
+        <label>Full name<input id="fullName" type="text" placeholder="Enter your full name" autocomplete="name" required maxlength="100"></label>
+        <label>University email<input id="registerEmail" type="email" placeholder="Your approved university email" autocomplete="email" required></label>
+        <label>Registration / staff ID<input id="campusId" type="text" placeholder="Enter your university ID" required maxlength="40"></label>
+        <label>Account type<select id="role" required><option value="student">Student</option><option value="staff">Staff</option><option value="vendor">Vendor (approval required)</option></select></label>
+        <label>Create password<input id="registerPassword" type="password" placeholder="At least 8 characters" autocomplete="new-password" minlength="8" required></label>
+        <button class="submit" type="submit">Create account <span>→</span></button>
+        <p class="fine">Your account may require email and university identity verification. Vendor accounts require administrator approval.</p>
+      </form>
+      <div id="message" class="message" role="status" aria-live="polite"></div>
+      <div class="security"><span>♢</span> Your university ID is not your password. Never share your password or verification code.</div>
+    </section>
+    <p class="back"><a href="index.html">← Back to FUASK CONNECT</a></p>
+  </main>
+  <script type="module" src="auth.js"></script>
+</body></html>
