@@ -112,12 +112,48 @@
         <section class="page" id="page-assistant">
           <div class="page-title"><div class="eyebrow">YOUR CAMPUS STUDY COMPANION</div><h1>FUASK AI assistant</h1><p>Ask questions, understand difficult topics and get help finding resources.</p></div>
           <div class="ai-shell"><div class="ai-head"><div class="assistant-orb">✳</div><div><strong>FUASK Assistant</strong><small><span class="live-dot"></span> Ready for a conversation preview</small></div></div><div class="ai-messages" id="aiMessages"><div class="bot-message">Hello! I'm your FUASK study companion. In the full version, I’ll help explain course topics, guide you to learning materials and answer campus-related questions. What would you like help with?</div></div><form class="ai-input" id="aiForm"><input id="aiPrompt" placeholder="Ask a question..." autocomplete="off"><button aria-label="Send message">➤</button></form><small class="disclaimer">Preview interface — AI responses will be connected to a secure AI service in a later stage.</small></div>
-        </section>
 
-        <section class="page" id="page-account">
-          <div class="page-title"><div class="eyebrow">YOUR SPACE</div><h1>Account and access</h1><p>FUASK CONNECT is designed for students, staff and approved vendors.</p></div>
-          <div class="account-grid"><div class="account-card"><span>🎓</span><h2>Student access</h2><p>Register with your university registration number and complete the required identity verification.</p><button class="primary-button" data-notice="Student registration will be enabled after secure authentication is connected.">Student registration</button></div><div class="account-card"><span>🏫</span><h2>Staff access</h2><p>University staff can join through an approved staff verification process.</p><button class="secondary-button" data-notice="Staff access will be enabled after the university verification process is agreed.">Staff sign in</button></div><div class="account-card"><span>🛍️</span><h2>Vendor access</h2><p>Approved sellers and service providers can manage listings and customer requests.</p><button class="secondary-button" data-notice="Vendor applications will be reviewed by platform administrators.">Vendor application</button></div></div>
-        </section>
+
+        
+<section class="page" id="page-account">
+  <div class="page-title">
+    <div class="eyebrow">YOUR SPACE</div>
+    <h1>Account and access</h1>
+    <p>Join FUASK CONNECT and access your campus community.</p>
+  </div>
+
+  <div class="account-grid">
+    <div class="account-card">
+      <span>🎓</span>
+      <h2>Student access</h2>
+      <p>Register with your university registration number.</p>
+      <button class="primary-button"
+        onclick="window.location.href='auth.html'">
+        Student registration
+      </button>
+    </div>
+
+    <div class="account-card">
+      <span>🏫</span>
+      <h2>Staff access</h2>
+      <p>Sign in using your approved staff account.</p>
+      <button class="secondary-button"
+        onclick="window.location.href='auth.html'">
+        Staff sign in
+      </button>
+    </div>
+
+    <div class="account-card">
+      <span>🛍️</span>
+      <h2>Vendor access</h2>
+      <p>Apply to become an approved campus vendor.</p>
+      <button class="secondary-button"
+        onclick="window.location.href='auth.html'">
+        Vendor application
+      </button>
+    </div>
+  </div>
+</section>
       </div>
     </main>
   </div>
